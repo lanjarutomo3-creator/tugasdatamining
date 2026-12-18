@@ -1,0 +1,22 @@
+LAPORAN KESIMPULAN - PRAKTIKUM 8 DATA MINING
+=============================================
+1. Data bersih: 50656 baris, 19 kolom (belum termasuk kolom klaster).
+2. Jumlah klaster K-Means terpilih: 2
+3. Apriori : 205 itemset, 241 aturan
+   FP-Growth: 205 itemset, 241 aturan
+   Hasil kedua metode sama: Ya
+4. Tiga aturan asosiasi terkuat (urut lift):
+   - ipk=Tinggi, sosmed=Rendah -> lama=Cepat, stres=Rendah (lift=3.07)
+   - ipk=Tinggi, stres=Rendah -> lama=Cepat, sosmed=Rendah (lift=3.06)
+   - sosmed=Tinggi -> stres=Tinggi (lift=3.04)
+5. Akurasi model prediksi:
+   - ipk: MAE=0.274, RMSE=0.350, R2=0.740
+   - lama_studi_tahun: MAE=0.331, RMSE=0.440, R2=0.766
+6. Fitur paling berpengaruh (importance untuk IPK): jam_sosmed_per_hari (0.52), jam_belajar_per_hari (0.23), pct_kehadiran (0.09)
+   Catatan: importance menunjukkan seberapa membantu fitur untuk menebak target, bukan bukti sebab-akibat.
+7. Kesimpulan perilaku: (TULIS DENGAN BAHASAMU SENDIRI berdasarkan T09, T11 dan T16; data ini hasil simulasi.)
+8. Prediksi skenario (bonus):
+        profil  ipk_prediksi  lama_studi_prediksi
+      Disiplin          3.96                 3.53
+  Candu sosmed          1.18                 5.95
+Umum/rata-rata          3.05                 4.37
